@@ -50,4 +50,4 @@ DELETE FROM roupa
 WHERE codigo = 6666777;
 
 SELECT * FROM roupa
-WHERE  preco <100.00
+WHERE  preco <100.00;
