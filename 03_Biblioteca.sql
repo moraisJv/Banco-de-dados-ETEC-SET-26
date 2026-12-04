@@ -1,7 +1,8 @@
 CREATE DATABASE Biblioteca;
 use Biblioteca;
 CREATE TABLE livro(
-codigo int auto_increment Primary key not null,
+codigo int 
+auto_increment Primary key not null,
 titulo varchar (255),
 autor varchar(255),
 genero varchar(100),
